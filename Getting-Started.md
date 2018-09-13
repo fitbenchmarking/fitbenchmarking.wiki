@@ -1,1 +1,1 @@
-Here goes the getting started stuff.
+## Section for Getting Started

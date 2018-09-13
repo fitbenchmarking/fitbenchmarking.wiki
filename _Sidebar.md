@@ -1,2 +1,6 @@
-[Home](Home)
-[Getting Started](Getting-Started)
+* [**Home**](Home)
+* [**Getting Started**](Getting-Started)
+    * [Setting up Python](Setting-up-Python)
+* [**Advanced Installation**](Advanced-Installation)
+* [**Example Run Script**](Example-Run-Script)
+* [**Contributing**](Contributing)
