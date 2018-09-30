@@ -2,6 +2,6 @@
 * [**Getting Started**](Getting-Started)
     * [Setting up Python](Setting-up-Python)
     * [Installing Mantid](Installing-Mantid)
-* [**Installation Options**](Installation-Options)
 * [**Run Scripts**](Run-Scripts)
-* [**Contributing**](Contributing)
+* [**Adding Your Software for Benchmarking**](Contributing)
+
