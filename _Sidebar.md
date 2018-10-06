@@ -4,4 +4,3 @@
     * [Installing Mantid](Installing-Mantid)
 * [**Run Scripts**](Run-Scripts)
 * [**Adding Your Software for Benchmarking**](Contributing)
-
