@@ -3,4 +3,4 @@
     * [Setting up Python](Setting-up-Python)
     * [Installing Mantid](Installing-Mantid)
 * [**Run Scripts**](Run-Scripts)
-* [**Adding Your Software for Benchmarking**](Contributing)
+* [**Extending FitBenchmarking**](Extending)
