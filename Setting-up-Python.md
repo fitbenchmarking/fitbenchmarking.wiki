@@ -1,5 +1,4 @@
 ## Windows
----
 
 ### Download and Install Python
 Download python 2.7 [here](https://www.python.org/downloads/release/python-2715/). From the list at the bottom of the page, please select `Windows x86 MSI installer`.
@@ -31,7 +30,6 @@ This concludes the python installation guide for Windows 7/10.
 
 
 ## Linux
----
 Python comes with the supported versions of Ubuntu (18.04 or 16.04).
 
 ### Setting up Pip and Setuptools

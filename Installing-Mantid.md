@@ -1,5 +1,4 @@
 ## Windows
----
 
 The fitbenchmarking setup does not currently support installing mantid through it. Mantid can be downloaded from [here](http://download.mantidproject.org/).
 From the [Mantid installation instructions page](http://download.mantidproject.org/windows.html):
@@ -15,7 +14,6 @@ The steps below will guide you through installation of Mantid on Windows:
 **Note**: the installer will look for the drive with the most free disk space, which may include external devices. Installing and uninstalling on these devices is extremely slow, and not recommended.
 
 ## Linux
----
 
 ### Installing Through the FitBenchmarking Tool
 The fitbenchmarking tool does support installing mantid through it on Ubuntu 16.04 and Ubuntu 18.04. Open up a terminal and cd into the fitbenchmarking folder. Here, type
