@@ -8,6 +8,6 @@ The benchmarking starts by considering two problem sets (neutron and NIST). Each
 
 The final result table for neutron looks like this:
 
-![Result Table](Images/example_table)
+![Result Table](Images/example_table.png)
 
 The `example_runScript.py` file is heavily commented. If you want to learn more about how it works and how can he modifty it, please consult the file itself using a text editor.

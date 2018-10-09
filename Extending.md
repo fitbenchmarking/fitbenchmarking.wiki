@@ -18,7 +18,23 @@ To see what kind of data the problem object stores, consult the `utils/test_prob
 
 7. That is it. The benchmarking should take place now without any intervention. There might be small modifications that need to be made depending on case. If you run into problems, please see the [Home Page](Home).
 
+---
 
 ## Adding an Additional Software
 
+Adding an additional fitting software is a bit more complex than adding problem grups. The process is outlined in the steps below. These should be used as orientation only, since one cannot predict how your particular software works and if it has some kind of special requirements.
 
+1. In the `fitbenchmarking/fitbenchmarking/` folder, add an extra `elif` in the following file->functions:
+    - fitbenchmarking_one_problem.py->fit_one_function_def
+    - fitting/plotting/plots.py->get_start_guess_data
+    - fitting/prerequisites.py->prepare_software_prerequisites
+    - utils/setup_problem_groups->setup
+2. In the folder `fitbenchmarking/fitbenchmarking/fitting/` create a python script that deals with the specifics of your algorithm.
+    - It should contain at least the functions that are called in the `elif` statements that you modified above.
+    - Also, the benchmark function return a `result object` (fitbenchmarking/fitbenchmarking/utils/test_result.py) with all the necessary information (depending on what interests you).
+    - Along with the results object, it should return a best fit array/object which contains the data of the best fit.
+    - The script should deal with any prerequisites that the fitting software requires.
+3. There are two examples of these kind of files in `fitbenchmarking/fitbenchmarking/fitting`, represented by the files mantid.py and scipyfit.py.
+    - The two fitting software examples illustrate how to deal with quite different prerequisites.
+    - They also show how to apply a fitting algorithm to the base data sets (neutron and NIST).
+    - Finally, they are quite well documented and hence they should be easy to understand.
