@@ -24,7 +24,8 @@ To see what kind of data the problem object stores, consult the `utils/test_prob
 
 Adding an additional fitting software is a bit more complex than adding problem grups. The process is outlined in the steps below. These should be used as orientation only, since one cannot predict how your particular software works and if it has some kind of special requirements.
 
-1. In the `fitbenchmarking/fitbenchmarking/` folder, add an extra `elif` in the following `file->functions`:
+1. In the `fitbenchmarking/fitbenchmarking/` folder, add an extra `elif` in the following
+`file->functions`:
     - fitbenchmarking_one_problem.py->fit_one_function_def
     - fitting/plotting/plots.py->get_start_guess_data
     - fitting/prerequisites.py->prepare_software_prerequisites
