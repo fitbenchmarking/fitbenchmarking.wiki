@@ -5,4 +5,4 @@
 2. Open up a terminal (command prompt) and go into the `fitbenchmarking` directory.
 3. Once you are in the right directory, type `python setup.py install`.
 4. Install mantid, platform specific instructions [here](https://github.com/mantidproject/fitbenchmarking/wiki/Installing-Mantid).
-5. Finally run `example_scripts/example_runScript.py`, located in the example_scripts folder. This example script fit benchmarks Mantid using all the available minimizers. The result tables can be found in `example_scripts/results`.
+5. Finally run `fitbenchmarking/example_scripts/example_runScript.py`, located in the example_scripts folder. This example script fit benchmarks Mantid using all the available minimizers. The result tables can be found in `example_scripts/results`.
