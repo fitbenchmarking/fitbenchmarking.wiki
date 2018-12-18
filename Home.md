@@ -1,6 +1,7 @@
 # FitBenchmarking
 FitBenchmarking is an open source tool for comparing different minimizers/fitting frameworks based on their accuracy and runtimes.
-Support is available on the [mantid slack](https://mantid.slack.com/) or on the [fitbenchmarking slack](https://comparefitminimizers.slack.com). Otherwise, you can send an email to patrickodagiu(at)gmail.com.
+
+Please don't hesitate to email any service requests (request for information, new feature requests etc) and incidents (bugs, something it not working etc) to <fitbenchmarking.supp@gmail.com>. Also, if you would like to contribute to this package please don't hesitate to contact us via this email.
 
 **Supported (and tested) Platforms:** Windows 10, Windows 7, Ubuntu 16.04, Ubuntu 18.04
 # Content on this wiki
