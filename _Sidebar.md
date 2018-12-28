@@ -4,3 +4,5 @@
     * [Installing Mantid](Installing-Mantid)
 * [**Run Scripts**](Run-Scripts)
 * [**Extending FitBenchmarking**](Extending)
+	* [Adding Problem Groups](Problem-Groups)
+	* [Adding Additional Fitting Software](Fitting-Software)
