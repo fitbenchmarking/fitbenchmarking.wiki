@@ -8,7 +8,7 @@ _This page describes how to add a problem group to the fit benchmarking software
 
 4. In the `fitbenchmarking/parse` folder, create another python file with methods that parse your file and store your data in a problem defintion object provided by fitBenchmarking.
 
-Models examples are found in the `parse_nist.py` and `parse_neutron.py` files. Please follow these closely and use the provided problem object to store all the relevant problem data.
+Model examples are found in the `parse_nist.py` and `parse_neutron.py` files. Please follow these closely and use the provided problem object to store all the relevant problem data.
 **Your final parsing function should only take the file name to be parsed as an input.**
 
 5. Modify `parse.py` method `parse_problem_file` to call the file you created in the previous step.
