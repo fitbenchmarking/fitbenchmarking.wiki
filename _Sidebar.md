@@ -5,4 +5,5 @@
 * [**Run Scripts**](Run-Scripts)
 * [**Extending FitBenchmarking**](Extending)
 	* [Adding Problem Groups](Problem-Groups)
+        * [Adding Data Types](Data-Types)
 	* [Adding Additional Fitting Software](Fitting-Software)
