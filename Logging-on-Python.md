@@ -10,11 +10,10 @@ The URL below leads to the official Python website that contains detailed descri
 
 https://docs.python.org/2/library/logging.html#logrecord-attributes
  
-# Logging Techniques for Python #
+# Be aware of this #
 
-  * Logging can increase the runtime of the program significantly. It is best to avoid using it in      large and nested loops
-  * Log messages can be sent to multiple destinations. Some destinations are dedicated to the software developers while some are for users. It is important to set the level for each destination as some destination might not require low-level log messages. More information can be found on the [logging cookbook](https://docs.python.org/3/howto/logging-cookbook.html#logging-to-multiple-destinations).
- * Some software could contain multiple scripts, and each script could send multiple log messages. It would beneficial to include, in the log messages, the script/file name which they are sent from so that software developers can easily track down, edit or investigate the messages.  
+* Logging can increase the runtime of the program significantly. It is best to avoid using it in large and nested loops
+* Log messages can be sent to multiple destinations. Some destinations are dedicated to the software developers while some are for users. It is important to set the level for each destination as some destination might not require low-level log messages. More information on this can be found [here](https://docs.python.org/3/howto/logging-cookbook.html#logging-to-multiple-destinations).  
 
 
 
