@@ -8,5 +8,5 @@
     * [Adding Fitting Problem Definition Types](Fitting-Problem-Definition-Types)
     * [Adding Additional Fitting Software](Fitting-Software)
 * Developer Documentation
-    * [Logging]()
+    * [Logging](Logging)
 
