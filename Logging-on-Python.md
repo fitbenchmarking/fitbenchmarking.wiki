@@ -1,6 +1,6 @@
 # Description #
 
-Logging is the process of tracking certain events that occur when the software is running. This tool  is included in the Python standard library module. Logging calls can be included in different parts of the code to indicate the occurance of interested events. Such events could be categorised into different levels depending on their types. For instance, events that occur during the normal opertation of a program are considered to be level "INFO" while software errors are of level "ERROR". Logging is done in a form of a message that could contain the timestamp and/or level of each event.
+Logging is the process of tracking certain events that occur when the software is running. This tool  is included in the Python standard library module. Logging calls can be included in different parts of the code to indicate the occurance of interested events. Such events could be categorised into different levels depending on their types. For instance, events that occur during the normal opertation of a program are considered to be level "INFO" while software errors are of level "ERROR". Logging is done in a form of a text message that could contain the timestamp and/or level of each event.
 
 The benefit of the logging API is that all modules in Python can contribute to the logging. In other words, it means that your software/application log can include its own log messages as well as log messages from any external or third-party modules. 
 
