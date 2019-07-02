@@ -1,3 +1,21 @@
 # Description #
 
-Logging is the process of tracking certain events that occur when the software is running. 
+Logging is the process of tracking certain events that occur when the software is running. This tool  is included in the Python standard library module. Logging calls can be included in different parts of the code to indicate the occurance of interested events. Such events could be categorised into different levels depending on their types. For instance, events that occur during the normal opertation of a program are considered to be level "INFO" while software errors are of level "ERROR". Logging is done in a form of a message that could contain the timestamp and/or level of each event.
+
+The benefit of the logging API is that all modules in Python can contribute to the logging. In other words, it means that your software/application log can include its own log messages as well as log messages from any external or third-party modules. 
+
+# Python Logging Documentation and Tutorials #
+
+The URL link attached below leads to the official Python website that contains detailed descriptions and available commands for logging. Additionally, there are useful tutorials on how to perform a basic logging on your program.
+
+https://docs.python.org/2/library/logging.html#logrecord-attributes
+ 
+# Logging Techniques for Python #
+
+  * Logging can increase the runtime of the program significantly. It is best to avoid using it in      large and nested loops
+  * Log messages can be sent to multiple destinations. Some destinations are dedicated to the software developers while some are for the users. It is important to set the level for each destination as some destination might not require low-level log messages. More information can be found on the [logging cookbook](https://docs.python.org/3/howto/logging-cookbook.html#logging-to-multiple-destinations).
+ * Some software could contain multiple scripts, and each script could send multiple log messages. It would beneficial to include, in the log messages, the script/file name which they are sent from so that software developers can easily track down, edit or investigate the messages.  
+
+
+
+
