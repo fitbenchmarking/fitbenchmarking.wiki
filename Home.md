@@ -1,9 +1,10 @@
 # FitBenchmarking
 FitBenchmarking is an open source tool for comparing different minimizers/fitting frameworks based on their accuracy and runtimes.
 
-Please don't hesitate to email any service requests (request for information, new feature requests etc) and incidents (bugs, something it not working etc) to <fitbenchmarking.supp@gmail.com>. Also, if you would like to contribute to this package please don't hesitate to contact us via this email.
+FitBenchmarking is cross platform and should install and run on Windows, Linux and Mac OS. As of this writing the tool does not have instructions and/or code for setting it up to run on specialised hardware.
 
-**Supported (and tested) Platforms:** Windows 10, Windows 7, Ubuntu 16.04, Ubuntu 18.04
+For questions, requests etc. don't hesitate to contact us on <fitbenchmarking.supp@gmail.com>.
+
 # Content on this wiki
 Almost all content on this wiki is for developers with the exception of the Getting Started page.
 
