@@ -1,3 +1,8 @@
+**Here are some supporting instructions for installing Python 2.7 on different platforms.**
+ 
+[Windows](#Windows)  
+[Linux](#Linux)     
+
 ## Windows
 
 ### Download and Install Python
