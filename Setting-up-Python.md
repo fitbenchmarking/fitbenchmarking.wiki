@@ -6,7 +6,7 @@
 ## Windows
 
 ### Download and Install Python
-Download python 2.7 [here](https://www.python.org/downloads/release/python-2715/). From the list at the bottom of the page, please select `Windows x86 MSI installer`.
+Download python 2.7 [here](https://www.python.org/downloads/release/python-2715/). From the list at the bottom of the page, please select `Windows x86-64 MSI installer` or `Windows x86 MSI installer`.
 Double click and run the installer with the default options.
 
 ### Add the Python 2.7 Directory to your Path Environment Variable
