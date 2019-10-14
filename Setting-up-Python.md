@@ -19,6 +19,7 @@ Click **edit** and append the Python path at the end of the string like so:
 
 ![Appending Python Path](Images/AppendingPath.png)
 
+Adding `c:\python27\script\` to the path also gives you direct access to executables within that folder also, which may be convenient, such as Pip.
 
 ## Linux
 Python comes with the supported versions of Ubuntu (18.04 or 16.04).
